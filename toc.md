@@ -1,3 +1,4 @@
+```
 being-ml-engineer/
 ├── notes/
 │   ├── books/
@@ -53,3 +54,4 @@ being-ml-engineer/
     ├── books.md                       # Book recommendations & reading list
     ├── courses.md
     └── papers.md
+```
